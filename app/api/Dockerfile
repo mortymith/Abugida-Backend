@@ -25,7 +25,7 @@ ARG BUILD_VERSION=0.0.1
 # ── Stage 0: Shared base ────────────────────────────────────────────
 # oven/bun pinned by digest (multi-arch index) for reproducible,
 # supply-chain-safe builds. Bump the tag AND digest together.
-FROM oven/bun:1.4.4-alpine@sha256:4cf82f5686b196504fe119db3fcd9185b191f82ece82c40680e597228ec6070a AS base
+FROM oven/bun:1.5.0-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645 AS base
 
 # Version pins (single source of truth for this inline copy).
 ARG PNPM_VERSION=12.15.0
